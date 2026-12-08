@@ -13,12 +13,6 @@ I am a **Cyber Security Engineer** based in **Uzbekistan**, specializing in netw
 
 ---
 
-### 📊 GitHub Analytics
-![Abrorjon's GitHub stats](https://vercel.app/api?username=abrorjon-olimjonov&show_icons=true&theme=tokyonight
-)
-
----
-
 ### 📫 Contact & Connect
 * **Telegram:** [@the_abrorjon](https://t.me/the_abrorjon)
 * **Email:** abrorjon.olimjonov09@gmail.com
