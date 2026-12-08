@@ -19,5 +19,5 @@ I am a **Cyber Security Engineer** based in **Uzbekistan**, specializing in netw
 ---
 
 ### 📫 Contact & Connect
-* **Telegram:** [@the_abrorjon](https://t.me@the_abrorjon)
+* **Telegram:** [@the_abrorjon](https://t.me.@the_abrorjon)
 * **Email:** abrorjon.olimjonov09@gmail.com
